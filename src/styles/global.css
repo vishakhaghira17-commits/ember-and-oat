@@ -475,7 +475,7 @@ svg.i {
 
   .hero-media {
     justify-self: center;
-    order: -1;
+    order: 0;
     max-width: 390px;
   }
 
